@@ -1,6 +1,6 @@
 | eka | toka | kolmas | neljäs |
 |:--:||:--:||:--:||:--:|
-| apina | paavo | mirjami | nakki |
+| apina |paavo |mirjami |nakki |
 
 * jesus
 * christ
